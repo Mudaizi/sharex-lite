@@ -72,7 +72,8 @@ namespace ShareX
         public HotkeyType TrayLeftDoubleClickAction = HotkeyType.OpenMainWindow;
         public HotkeyType TrayMiddleClickAction = HotkeyType.ClipboardUploadWithContentViewer;
 
-        public bool AutoCheckUpdate = true;
+        // sharex-lite: 默认关闭自动检查更新，避免启动时弹出更新提示
+        public bool AutoCheckUpdate = false;
         public UpdateChannel UpdateChannel = UpdateChannel.Release;
         // TEMP: For backward compatibility
         public bool CheckPreReleaseUpdates = false;

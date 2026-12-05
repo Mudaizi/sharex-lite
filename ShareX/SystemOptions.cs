@@ -40,7 +40,8 @@ namespace ShareX
 
         public static void UpdateSystemOptions()
         {
-            DisableUpdateCheck = GetSystemOptionBoolean("DisableUpdateCheck");
+            // sharex-lite: 精简版不再与原版 ShareX 仓库联动，彻底关闭更新检查与更新提示
+            DisableUpdateCheck = true;
             DisableUpload = GetSystemOptionBoolean("DisableUpload");
             DisableLogging = GetSystemOptionBoolean("DisableLogging");
             PersonalPath = GetSystemOptionString("PersonalPath");
